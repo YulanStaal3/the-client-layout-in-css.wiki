@@ -42,6 +42,7 @@ Ik heb in Github een commit message ingevoerd, vervolgens heb ik deze Commit gep
 
 De link naar mijn layouts:
 
+https://yulanstaal3.github.io/the-client-layout-in-css/
 
 # Testen
 
