@@ -36,4 +36,14 @@ Ik heb het grid toegepast op mijn document elementen (grid-area):
         _grid-area: footer;_
       _}_
 
+#### Integreren 
+
+Ik heb in Github een commit message ingevoerd, vervolgens heb ik deze Commit gepusht. Ik heb voor de basic grid lay-outs gebruik gemaakt van grid-template-areas. Ik vond dit aan het begin nog erg lastig maar vanaf ongeveer layout 3/4 werd het steeds iets makkelijker. 
+
+De link naar mijn layouts:
+
+
+##### Testen
+
+Voor het testen heb ik mijn repository geopend via de directe link om te kijken of alles werkt. Ook heb ik de link via een ander device getest namelijk via mijn iPad. 
 
