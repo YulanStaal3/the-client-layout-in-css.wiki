@@ -20,21 +20,21 @@ grid-template-areas_
 
 Ik heb het grid toegepast op mijn document elementen (grid-area):
 
-  _header {_
-        _grid-area: header;_
-      _}_
+     header {_
+        grid-area: header;_
+      _}
 
-      _nav {_
+      nav {_
         _grid-area: nav;_
-      _}_
+      _}
 
-      _main {_
+      main {_
         _grid-area: main;_
-      _}_
+      _}
 
-      _footer {_
+      footer {_
         _grid-area: footer;_
-      _}_
+      _}
 
 # Integreren 
 
